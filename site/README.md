@@ -52,7 +52,7 @@ Header variants (same markup as `index.html`, different layout):
 
 | Variant   | Used on        | Behavior                                      |
 |-----------|----------------|-----------------------------------------------|
-| `home`    | `index.html`   | Full hero, logo, weekly email CTA             |
+| `home`    | `index.html`   | Full hero, logo, farm email list CTA          |
 | `compact` | `about.html`, `contact-us.html`, `recipes.html` | Shorter hero, logo links home |
 | `minimal` | `thank-you.html`  | Simple bar, logo links home, no background |
 
