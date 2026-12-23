@@ -80,7 +80,7 @@
       <header class="guide-mast">
         <h1 class="guide-strip">Mushroom gifts for cooks and home growers</h1>
         <p class="guide-lead">
-          We grow mushrooms on our farm in Winston-Salem. A grow kit is a good gift for a cook or a home grower. <a href="/#weekly-availability">Join the farm email list</a> for recipes, grow tips, and farm news. We write first when fresh mushrooms are available.
+          We grow mushrooms on our farm in Winston-Salem. A grow kit is a good gift for a cook or a home grower. <a href="#gifts-news">Join the farm email list</a> for recipes, grow tips, and farm news. We write first when fresh mushrooms are available.
         </p>
       </header>
 
@@ -101,7 +101,7 @@
           For oyster and lion's mane kits from Mushroom Grow Kit Co., see our <a href="/guide/grow-kits.html">mushroom grow kit page</a>.
         </p>
         <p>
-          These kits are from Mushroom Grow Kit Co. We do not list prices here. Check the current price on their site. Use code BROWNDEERMUSHROOMS for 10% off these kits.
+          These kits are from Mushroom Grow Kit Co. We do not list prices here. Check the current price on their site. Use code BROWNDEERMUSHROOMS for 10% off these kits. These links are affiliate links, so we may earn a small commission at no extra cost to you.
         </p>
         <div class="guide-recipes">
           <article class="guide-recipe">
@@ -256,6 +256,23 @@
           </article>
         </div>
       </section>
+
+      <div class="form-container" id="gifts-news">
+        <h3>Get mushroom recipes and farm notes</h3>
+        <p>I send a short note with new recipes, grow tips, and farm news. No spam.</p>
+        <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <input type="hidden" name="form-name" value="newsletter">
+          <input type="hidden" name="source" value="gifts">
+          <p class="hidden-visually">
+            <label>Don’t fill this out: <input name="bot-field"></label>
+          </p>
+          <div class="form-group">
+            <label for="newsletter-email-gifts">Email address</label>
+            <input type="email" id="newsletter-email-gifts" name="email" required autocomplete="email" placeholder="your.email@example.com">
+          </div>
+          <button type="submit" class="btn">Sign me up</button>
+        </form>
+      </div>
 
       <nav class="guide-more" aria-label="More from our guide">
         <h2 class="guide-strip">From our guides</h2>
