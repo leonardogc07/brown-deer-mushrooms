@@ -250,6 +250,23 @@
         </p>
       </section>
 
+      <div class="form-container" id="golden-enoki-news">
+        <h3>Get golden enoki recipes from our farm</h3>
+        <p>I send a short note with new recipes, grow tips, and farm news. No spam.</p>
+        <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <input type="hidden" name="form-name" value="newsletter">
+          <input type="hidden" name="source" value="golden-enoki">
+          <p class="hidden-visually">
+            <label>Don’t fill this out: <input name="bot-field"></label>
+          </p>
+          <div class="form-group">
+            <label for="newsletter-email-golden-enoki">Email address</label>
+            <input type="email" id="newsletter-email-golden-enoki" name="email" required autocomplete="email" placeholder="your.email@example.com">
+          </div>
+          <button type="submit" class="btn">Sign me up</button>
+        </form>
+      </div>
+
       <nav class="guide-more" aria-label="More from our guide">
         <h2 class="guide-strip">More from our guide</h2>
         <ul>
